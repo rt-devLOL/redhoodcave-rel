@@ -1,0 +1,19 @@
+{
+  "versionCode": 14,
+  "versionName": "9.51-zh",
+  "apkUrl": "https://github.com/rt-devLOL/redhoodcave-rel/releases/download/v9.51-zh-c14/RedHoodCave.bin",
+  "apkMirrors": [
+    "https://ghfast.top/https://github.com/rt-devLOL/redhoodcave-rel/releases/download/v9.51-zh-c14/RedHoodCave.bin",
+    "https://gh.nxnow.top/https://github.com/rt-devLOL/redhoodcave-rel/releases/download/v9.51-zh-c14/RedHoodCave.bin",
+    "https://v6.gh-proxy.com/https://github.com/rt-devLOL/redhoodcave-rel/releases/download/v9.51-zh-c14/RedHoodCave.bin",
+    "https://hk.gh-proxy.com/https://github.com/rt-devLOL/redhoodcave-rel/releases/download/v9.51-zh-c14/RedHoodCave.bin",
+    "https://gh-proxy.org/https://github.com/rt-devLOL/redhoodcave-rel/releases/download/v9.51-zh-c14/RedHoodCave.bin",
+    "https://gh-proxy.com/https://github.com/rt-devLOL/redhoodcave-rel/releases/download/v9.51-zh-c14/RedHoodCave.bin",
+    "https://gh.chjina.com/https://github.com/rt-devLOL/redhoodcave-rel/releases/download/v9.51-zh-c14/RedHoodCave.bin",
+    "https://github.com/rt-devLOL/redhoodcave-rel/releases/download/v9.51-zh-c14/RedHoodCave.bin"
+  ],
+  "sizeBytes": 505339335,
+  "sha256": "a4fd73793df49732c13bb0e512e886921204138fe3b3cbbbe2fd1734e7c8f55a",
+  "forceUpdate": false,
+  "changelog": "1. 独立安卓直装版 v9.51 汉化，支持自定义拖动虚拟按键与内置可选作弊\n2. 新增全回想安全借道回想屋及应用内多镜像热更新"
+}
