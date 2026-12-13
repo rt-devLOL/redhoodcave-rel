@@ -1,19 +1,19 @@
 {
-  "versionCode": 33,
+  "versionCode": 34,
   "versionName": "9.51-zh",
-  "apkUrl": "https://github.com/rt-devLOL/redhoodcave-rel/releases/download/v9.51-zh-c33/RedHoodCave.bin",
+  "apkUrl": "https://github.com/rt-devLOL/redhoodcave-rel/releases/download/v9.51-zh-c34/RedHoodCave.bin",
   "apkMirrors": [
-    "https://ghfast.top/https://github.com/rt-devLOL/redhoodcave-rel/releases/download/v9.51-zh-c33/RedHoodCave.bin",
-    "https://gh.nxnow.top/https://github.com/rt-devLOL/redhoodcave-rel/releases/download/v9.51-zh-c33/RedHoodCave.bin",
-    "https://v6.gh-proxy.com/https://github.com/rt-devLOL/redhoodcave-rel/releases/download/v9.51-zh-c33/RedHoodCave.bin",
-    "https://hk.gh-proxy.com/https://github.com/rt-devLOL/redhoodcave-rel/releases/download/v9.51-zh-c33/RedHoodCave.bin",
-    "https://gh-proxy.org/https://github.com/rt-devLOL/redhoodcave-rel/releases/download/v9.51-zh-c33/RedHoodCave.bin",
-    "https://gh-proxy.com/https://github.com/rt-devLOL/redhoodcave-rel/releases/download/v9.51-zh-c33/RedHoodCave.bin",
-    "https://gh.chjina.com/https://github.com/rt-devLOL/redhoodcave-rel/releases/download/v9.51-zh-c33/RedHoodCave.bin",
-    "https://github.com/rt-devLOL/redhoodcave-rel/releases/download/v9.51-zh-c33/RedHoodCave.bin"
+    "https://ghfast.top/https://github.com/rt-devLOL/redhoodcave-rel/releases/download/v9.51-zh-c34/RedHoodCave.bin",
+    "https://gh.nxnow.top/https://github.com/rt-devLOL/redhoodcave-rel/releases/download/v9.51-zh-c34/RedHoodCave.bin",
+    "https://v6.gh-proxy.com/https://github.com/rt-devLOL/redhoodcave-rel/releases/download/v9.51-zh-c34/RedHoodCave.bin",
+    "https://hk.gh-proxy.com/https://github.com/rt-devLOL/redhoodcave-rel/releases/download/v9.51-zh-c34/RedHoodCave.bin",
+    "https://gh-proxy.org/https://github.com/rt-devLOL/redhoodcave-rel/releases/download/v9.51-zh-c34/RedHoodCave.bin",
+    "https://gh-proxy.com/https://github.com/rt-devLOL/redhoodcave-rel/releases/download/v9.51-zh-c34/RedHoodCave.bin",
+    "https://gh.chjina.com/https://github.com/rt-devLOL/redhoodcave-rel/releases/download/v9.51-zh-c34/RedHoodCave.bin",
+    "https://github.com/rt-devLOL/redhoodcave-rel/releases/download/v9.51-zh-c34/RedHoodCave.bin"
   ],
   "sizeBytes": 505351623,
-  "sha256": "b14d2b4b497a1062eb6578d9646bc4ae8ae3c183898105ba543cf95c46fcaf5c",
+  "sha256": "a7169c7a5f5092d7a71df552e8e2c7c1acf5f499cf5707964d77aaa12e9a35f1",
   "forceUpdate": false,
-  "changelog": "1. 修复全游戏 CG/GIF 路径汉化误翻与回想屋视觉回想人物被误清的问题\n2. 新增战斗道具「一击必杀符」（不消耗，一击击破全体敌人；H 战斗保留直接判胜）\n3. 修复回想屋体验回想结束后误传回存档点及异常增加 HP/污染度的问题\n4. 修复切到后台/退出后游戏音乐继续播放的问题\n5. 修复应用内检查更新弹窗闪退，并升级为并发测速优选 + 6 线程分片并发加速下载\n6. 全游戏 959 处圆圈①符号替换为爱心♥，补齐 15 处日文漏翻，并完成全量 8,589 条精翻润色（统一术语标点、修正高潮用词、为谐音梗与玩梗补充简短括号注释）"
+  "changelog": "1. 升级应用内更新器为并发测速优选 + 6 线程分片并发加速下载（支持断点续传）\n2. 修复全游戏 CG/GIF 路径汉化误翻与回想屋视觉回想人物被误清的问题\n3. 新增战斗道具「一击必杀符」（不消耗，一击击破全体敌人；H 战斗保留直接判胜）\n4. 修复回想屋体验回想结束后误传回存档点及异常增加 HP/污染度的问题\n5. 修复切到后台/退出后游戏音乐继续播放的问题\n6. 全游戏 959 处圆圈①符号替换为爱心♥，补齐 15 处日文漏翻，并完成全量 8,589 条精翻润色（含谐音梗/玩梗简短括号注释）"
 }
