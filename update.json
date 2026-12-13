@@ -19,21 +19,21 @@
   "changelog": "1. 新增轻量增量资源热更新（www/ 文本、剧情、事件、图片与脚本修复可走几 MB 补丁免安装秒更；整包升级自动清理旧热更）\n2. 升级整包更新器为并发测速优选 + 6 线程分片并发加速下载（支持断点续传）\n3. 修复全游戏 CG/GIF 路径误翻、回想屋视觉回想人物被误清、体验回想异常传回存档点等问题\n4. 新增战斗道具「一击必杀符」\n5. 修复切到后台/退出后游戏音乐继续播放的问题\n6. 全游戏 959 处圆圈①替换为爱心♥，完成全量 8,589 条精翻润色（含谐音梗/玩梗简短括号注释）",
   "patch": {
     "baseVersionCode": 35,
-    "patchVersion": 1,
-    "url": "https://github.com/rt-devLOL/redhoodcave-rel/releases/download/v9.51-zh-c35-p1/patch_c35_p1.zip",
+    "patchVersion": 2,
+    "url": "https://github.com/rt-devLOL/redhoodcave-rel/releases/download/v9.51-zh-c35-p2/patch_c35_p2.zip",
     "mirrors": [
-      "https://ghfast.top/https://github.com/rt-devLOL/redhoodcave-rel/releases/download/v9.51-zh-c35-p1/patch_c35_p1.zip",
-      "https://gh.nxnow.top/https://github.com/rt-devLOL/redhoodcave-rel/releases/download/v9.51-zh-c35-p1/patch_c35_p1.zip",
-      "https://v6.gh-proxy.com/https://github.com/rt-devLOL/redhoodcave-rel/releases/download/v9.51-zh-c35-p1/patch_c35_p1.zip",
-      "https://cdn.gh-proxy.com/https://github.com/rt-devLOL/redhoodcave-rel/releases/download/v9.51-zh-c35-p1/patch_c35_p1.zip",
-      "https://hk.gh-proxy.com/https://github.com/rt-devLOL/redhoodcave-rel/releases/download/v9.51-zh-c35-p1/patch_c35_p1.zip",
-      "https://gh-proxy.org/https://github.com/rt-devLOL/redhoodcave-rel/releases/download/v9.51-zh-c35-p1/patch_c35_p1.zip",
-      "https://gh-proxy.com/https://github.com/rt-devLOL/redhoodcave-rel/releases/download/v9.51-zh-c35-p1/patch_c35_p1.zip",
-      "https://gh.chjina.com/https://github.com/rt-devLOL/redhoodcave-rel/releases/download/v9.51-zh-c35-p1/patch_c35_p1.zip",
-      "https://github.com/rt-devLOL/redhoodcave-rel/releases/download/v9.51-zh-c35-p1/patch_c35_p1.zip"
+      "https://ghfast.top/https://github.com/rt-devLOL/redhoodcave-rel/releases/download/v9.51-zh-c35-p2/patch_c35_p2.zip",
+      "https://gh.nxnow.top/https://github.com/rt-devLOL/redhoodcave-rel/releases/download/v9.51-zh-c35-p2/patch_c35_p2.zip",
+      "https://v6.gh-proxy.com/https://github.com/rt-devLOL/redhoodcave-rel/releases/download/v9.51-zh-c35-p2/patch_c35_p2.zip",
+      "https://cdn.gh-proxy.com/https://github.com/rt-devLOL/redhoodcave-rel/releases/download/v9.51-zh-c35-p2/patch_c35_p2.zip",
+      "https://hk.gh-proxy.com/https://github.com/rt-devLOL/redhoodcave-rel/releases/download/v9.51-zh-c35-p2/patch_c35_p2.zip",
+      "https://gh-proxy.org/https://github.com/rt-devLOL/redhoodcave-rel/releases/download/v9.51-zh-c35-p2/patch_c35_p2.zip",
+      "https://gh-proxy.com/https://github.com/rt-devLOL/redhoodcave-rel/releases/download/v9.51-zh-c35-p2/patch_c35_p2.zip",
+      "https://gh.chjina.com/https://github.com/rt-devLOL/redhoodcave-rel/releases/download/v9.51-zh-c35-p2/patch_c35_p2.zip",
+      "https://github.com/rt-devLOL/redhoodcave-rel/releases/download/v9.51-zh-c35-p2/patch_c35_p2.zip"
     ],
-    "sizeBytes": 20179,
-    "sha256": "b6a6f2610d43240a521900c29bd64687b756255f9121d236456d69834ef240b7",
-    "changelog": "1. 增量资源热更新实测补丁（p1）\n2. 生效后设置页版本号将显示为 v9.51-zh (35-p1)"
+    "sizeBytes": 1184934,
+    "sha256": "7973828a3ffe53277a128bd3109f7deb85760d584801ffac6cdecf37b465ab99",
+    "changelog": "修复回想屋与事件中 3 处史莱姆图片路径前缀（蓝/红/绿）被误翻导致缺图报错的问题"
   }
 }
