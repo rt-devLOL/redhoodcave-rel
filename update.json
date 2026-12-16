@@ -32,8 +32,8 @@
       "https://gh.chjina.com/https://github.com/rt-devLOL/redhoodcave-rel/releases/download/v9.51-zh-c35-p3/patch_c35_p3.zip",
       "https://github.com/rt-devLOL/redhoodcave-rel/releases/download/v9.51-zh-c35-p3/patch_c35_p3.zip"
     ],
-    "sizeBytes": 7429,
-    "sha256": "d73670d3abb4bb10799cdd6ab61decb98ae129e272d33cf96a3041d274663eb5",
-    "changelog": "1. 修复部分旧版系统 WebView 机型横屏时游戏画面右半边偏移被裁切的问题\n2. 兼容老版本 WebView 虚拟按键层定位（含此前全部热更修复）"
+    "sizeBytes": 1192341,
+    "sha256": "e06542290bda547c387f4ba9c208c7f469e69717ec99293077097a96f68950b9",
+    "changelog": "1. 修复部分旧版系统 WebView 机型横屏时游戏画面右半边偏移被裁切的问题\n2. 兼容老版本 WebView 虚拟按键层定位（已累计包含此前全部热更修复）"
   }
 }
