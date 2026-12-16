@@ -19,21 +19,21 @@
   "changelog": "1. 新增轻量增量资源热更新（www/ 文本、剧情、事件、图片与脚本修复可走几 MB 补丁免安装秒更；整包升级自动清理旧热更）\n2. 升级整包更新器为并发测速优选 + 6 线程分片并发加速下载（支持断点续传）\n3. 修复全游戏 CG/GIF 路径误翻、回想屋视觉回想人物被误清、体验回想异常传回存档点等问题\n4. 新增战斗道具「一击必杀符」\n5. 修复切到后台/退出后游戏音乐继续播放的问题\n6. 全游戏 959 处圆圈①替换为爱心♥，完成全量 8,589 条精翻润色（含谐音梗/玩梗简短括号注释）",
   "patch": {
     "baseVersionCode": 35,
-    "patchVersion": 2,
-    "url": "https://github.com/rt-devLOL/redhoodcave-rel/releases/download/v9.51-zh-c35-p2/patch_c35_p2.zip",
+    "patchVersion": 3,
+    "url": "https://github.com/rt-devLOL/redhoodcave-rel/releases/download/v9.51-zh-c35-p3/patch_c35_p3.zip",
     "mirrors": [
-      "https://ghfast.top/https://github.com/rt-devLOL/redhoodcave-rel/releases/download/v9.51-zh-c35-p2/patch_c35_p2.zip",
-      "https://gh.nxnow.top/https://github.com/rt-devLOL/redhoodcave-rel/releases/download/v9.51-zh-c35-p2/patch_c35_p2.zip",
-      "https://v6.gh-proxy.com/https://github.com/rt-devLOL/redhoodcave-rel/releases/download/v9.51-zh-c35-p2/patch_c35_p2.zip",
-      "https://cdn.gh-proxy.com/https://github.com/rt-devLOL/redhoodcave-rel/releases/download/v9.51-zh-c35-p2/patch_c35_p2.zip",
-      "https://hk.gh-proxy.com/https://github.com/rt-devLOL/redhoodcave-rel/releases/download/v9.51-zh-c35-p2/patch_c35_p2.zip",
-      "https://gh-proxy.org/https://github.com/rt-devLOL/redhoodcave-rel/releases/download/v9.51-zh-c35-p2/patch_c35_p2.zip",
-      "https://gh-proxy.com/https://github.com/rt-devLOL/redhoodcave-rel/releases/download/v9.51-zh-c35-p2/patch_c35_p2.zip",
-      "https://gh.chjina.com/https://github.com/rt-devLOL/redhoodcave-rel/releases/download/v9.51-zh-c35-p2/patch_c35_p2.zip",
-      "https://github.com/rt-devLOL/redhoodcave-rel/releases/download/v9.51-zh-c35-p2/patch_c35_p2.zip"
+      "https://ghfast.top/https://github.com/rt-devLOL/redhoodcave-rel/releases/download/v9.51-zh-c35-p3/patch_c35_p3.zip",
+      "https://gh.nxnow.top/https://github.com/rt-devLOL/redhoodcave-rel/releases/download/v9.51-zh-c35-p3/patch_c35_p3.zip",
+      "https://v6.gh-proxy.com/https://github.com/rt-devLOL/redhoodcave-rel/releases/download/v9.51-zh-c35-p3/patch_c35_p3.zip",
+      "https://cdn.gh-proxy.com/https://github.com/rt-devLOL/redhoodcave-rel/releases/download/v9.51-zh-c35-p3/patch_c35_p3.zip",
+      "https://hk.gh-proxy.com/https://github.com/rt-devLOL/redhoodcave-rel/releases/download/v9.51-zh-c35-p3/patch_c35_p3.zip",
+      "https://gh-proxy.org/https://github.com/rt-devLOL/redhoodcave-rel/releases/download/v9.51-zh-c35-p3/patch_c35_p3.zip",
+      "https://gh-proxy.com/https://github.com/rt-devLOL/redhoodcave-rel/releases/download/v9.51-zh-c35-p3/patch_c35_p3.zip",
+      "https://gh.chjina.com/https://github.com/rt-devLOL/redhoodcave-rel/releases/download/v9.51-zh-c35-p3/patch_c35_p3.zip",
+      "https://github.com/rt-devLOL/redhoodcave-rel/releases/download/v9.51-zh-c35-p3/patch_c35_p3.zip"
     ],
-    "sizeBytes": 1184934,
-    "sha256": "7973828a3ffe53277a128bd3109f7deb85760d584801ffac6cdecf37b465ab99",
-    "changelog": "修复回想屋与事件中 3 处史莱姆图片路径前缀（蓝/红/绿）被误翻导致缺图报错的问题"
+    "sizeBytes": 7429,
+    "sha256": "d73670d3abb4bb10799cdd6ab61decb98ae129e272d33cf96a3041d274663eb5",
+    "changelog": "1. 修复部分旧版系统 WebView 机型横屏时游戏画面右半边偏移被裁切的问题\n2. 兼容老版本 WebView 虚拟按键层定位（含此前全部热更修复）"
   }
 }
